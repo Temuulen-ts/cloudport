@@ -1,0 +1,19 @@
+# dependencies
+node_modules/
+.venv/
+__pycache__/
+
+# build output
+dist/
+build/
+target/
+
+# env / secrets
+.env
+.env.local
+backend/src/main/resources/application.properties
+
+# IDE
+.idea/
+.vscode/
+*.iml
