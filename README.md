@@ -13,12 +13,6 @@
 
 **Cloud Port is a Google-Drive-style file storage app: upload files, search them, share them with a person or a whole team, and download them from anywhere.**
 
-The interesting part is what *doesn't* happen. When you upload a 2 GB video, those 2 GB never pass through the backend. The server's only job is to check who you are and hand your browser a short-lived, single-purpose link to the storage bucket. The browser then uploads straight there.
-
-That one decision is why a tiny server can look after a lot of files, and it shaped almost everything else in the project.
-
-
-
 ## What you can do with it
 
 - **Sign up with an email and password, or just use Google.** Both end up in the same place: a signed token that proves who you are.
